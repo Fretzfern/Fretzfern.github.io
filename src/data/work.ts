@@ -237,6 +237,7 @@ export const caseStudies: CaseStudy[] = [
   { src: '/cases/travel-time-taxi-geo.png', alt: 'Travel Time Taxi pages cited in AI search answers: taxihalifaxairport.com linked 41 times across 12 pages, led by the airport-to-downtown guide with 11 citations and the Uber vs taxi posts with 10 and 6' },
 ],
   },
+  ]
   {
     id: 'brown-coach-line',
     client: 'Brown Coach Line',
