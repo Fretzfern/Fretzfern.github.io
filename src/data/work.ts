@@ -92,6 +92,10 @@ export const caseStudies: CaseStudy[] = [
         title: 'UX and conversion optimization',
         body: 'Streamlined navigation and clear call-to-action paths to improve dwell time and reduce bounce rates.',
       },
+      {
+  title: 'AEO and AI search tracking',
+  body: 'Set up AI search (AEO) tracking across 12 topics and 41 prompts, led by airport ground transportation (12 prompts) and on-demand dispatch taxi service (9 prompts), with airport shuttle, car rental and parking topics behind them.',
+},
     ],
     results: [
       { value: '9/9', label: 'Local map grid points visible (average position 4, best position 1)' },
@@ -105,6 +109,7 @@ export const caseStudies: CaseStudy[] = [
       { value: '1,123 (+95.6%)', label: 'Business Profile views in October vs October 2024' },
       { value: '105 (+12.9%)', label: 'Profile interactions in November vs November 2024' },
       { value: '643 to 667', label: 'Sessions, October to November (GA4)' },
+      { value: '41 prompts', label: 'AI search prompts tracked across 12 topics (AEO)' },
     ],
     next:
       'Search Console clicks eased from 176 to 126 over the month and average position slipped from 16 to 18.5, as "roofing st catharines" and related terms dropped one or two places and Business Profile search appearances fell from 160 to 16. The next round recovers the core local service pages, rewrites titles and descriptions to lift the 0.4% click-through rate, adds internal links to lift Page Trust (13), and refreshes Business Profile posts, photos and citations.',
@@ -218,6 +223,7 @@ export const caseStudies: CaseStudy[] = [
     next:
       'Over the last three months clicks and impressions eased (744 to 612 clicks) and average position moved from 11.9 to 14.3. The next round targets click-through with sharper titles and descriptions, pushing "Halifax airport transportation" from #6 into the top 3, and closing the year-on-year Business Profile gap with reviews and Maps-focused posts.',
     shots: [
+      { src: '/cases/ttt-ai-visibility-topics.png', alt: 'Travel Time Taxi AI search topics report: 12 topics and 41 prompts tracked, led by Airport Ground Transportation (12 prompts) and On Demand Dispatch Taxi Service (9 prompts)' },
       { src: '/cases/ttt-gbp-map-rank.png', alt: 'Travel Time Taxi Google Business Profile local map rank for "taxi service halifax" across Halifax and Dartmouth: visible on 25 of 25 grid points, average position 3, best position 1, 72% in the top 3' },
       { src: '/cases/ttt-ga-august.jpg', alt: 'Travel Time Taxi Google Analytics overview, August 2026' },
       { src: '/cases/ttt-ga-september.jpg', alt: 'Travel Time Taxi Google Analytics overview, September 2026' },
