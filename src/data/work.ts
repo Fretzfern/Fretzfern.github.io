@@ -223,8 +223,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     next:
       'Over the last three months clicks and impressions eased (744 to 612 clicks) and average position moved from 11.9 to 14.3. The next round targets click-through with sharper titles and descriptions, pushing "Halifax airport transportation" from #6 into the top 3, and closing the year-on-year Business Profile gap with reviews and Maps-focused posts.',
-    shots: 
-      shots: [
+    shots:[
   { src: '/cases/ttt-gbp-map-rank.png', alt: 'Travel Time Taxi Google Business Profile local map rank for "taxi service halifax" across Halifax and Dartmouth: visible on 25 of 25 grid points, average position 3, best position 1, 72% in the top 3' },
   { src: '/cases/ttt-ga-august.jpg', alt: 'Travel Time Taxi Google Analytics overview, August 2026' },
   { src: '/cases/ttt-ga-september.jpg', alt: 'Travel Time Taxi Google Analytics overview, September 2026' },
