@@ -203,13 +203,9 @@ export const caseStudies: CaseStudy[] = [
   title: 'Local map rank tracking',
   body: 'Tracked "taxi service halifax" on a 25-point map grid covering Halifax and Dartmouth. The scan showed the business visible on all 25 of 25 points, with an average position of 3, a best position of 1 and 18 points in the top 3.',
 },
-      {
-  title: 'AEO and AI search tracking',
-  body: 'Set up AI search (AEO) tracking across 12 topics and 41 prompts, led by airport ground transportation (12 prompts) and on-demand dispatch taxi service (9 prompts), with airport shuttle, car rental and parking topics behind them.',
-},
-    {
+     {
   title: 'AEO and GEO: AI search visibility',
-  body: 'Tracked AI search visibility across 12 topics and 41 prompts. The site is linked in the AI answers for all 41, with 12 pages cited. The most-cited pages are the airport-to-downtown guide (11 citations) and the "Uber vs taxi" comparison posts (10 and 6), which shows the content worth extending next.',
+  body: 'Set up AI search (AEO and GEO) tracking across 12 topics and 41 prompts, led by airport ground transportation (12 prompts) and on-demand dispatch taxi service (9 prompts), with airport shuttle, car rental and parking topics behind them. The site is linked in the AI answers for all 41 prompts, with 12 pages cited. The most-cited pages are the airport-to-downtown guide (11 citations) and the "Uber vs taxi" comparison posts (10 and 6), which shows the content worth extending next.',
 },
     ],
     results: [
