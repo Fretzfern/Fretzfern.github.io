@@ -207,6 +207,10 @@ export const caseStudies: CaseStudy[] = [
   title: 'AEO and AI search tracking',
   body: 'Set up AI search (AEO) tracking across 12 topics and 41 prompts, led by airport ground transportation (12 prompts) and on-demand dispatch taxi service (9 prompts), with airport shuttle, car rental and parking topics behind them.',
 },
+    {
+  title: 'AEO and GEO: AI search visibility',
+  body: 'Tracked AI search visibility across 12 topics and 41 prompts. The site is linked in the AI answers for all 41, with 12 pages cited. The most-cited pages are the airport-to-downtown guide (11 citations) and the "Uber vs taxi" comparison posts (10 and 6), which shows the content worth extending next.',
+},
     ],
     results: [
       { value: '45 to 295', label: 'Conversions, August to September (GA4)' },
@@ -219,6 +223,7 @@ export const caseStudies: CaseStudy[] = [
       { value: '95/100', label: 'Site health score' },
       { value: '25/25', label: 'Local map grid points visible for "taxi service halifax" (average position 3, 72% in the top 3)' },
       { value: '41 prompts', label: 'AI search prompts tracked across 12 topics (AEO)' },
+      { value: '41 of 41', label: 'Tracked AI search prompts where the site is linked (12 pages cited)' },
     ],
     next:
       'Over the last three months clicks and impressions eased (744 to 612 clicks) and average position moved from 11.9 to 14.3. The next round targets click-through with sharper titles and descriptions, pushing "Halifax airport transportation" from #6 into the top 3, and closing the year-on-year Business Profile gap with reviews and Maps-focused posts.',
@@ -233,6 +238,8 @@ export const caseStudies: CaseStudy[] = [
       { src: '/cases/ttt-top-keywords.jpg', alt: 'Travel Time Taxi top, jumped and dropped keywords' },
       { src: '/cases/ttt-gbp-august.jpg', alt: 'How people discovered the Travel Time Taxi Business Profile, August 2026' },
       { src: '/cases/ttt-gbp-september.jpg', alt: 'How people discovered the Travel Time Taxi Business Profile, September 2026' },
+      { src: '/cases/ttt-ai-visibility-topics.png', alt: 'Travel Time Taxi AI search topics report: 12 topics and 41 prompts tracked, led by Airport Ground Transportation (12 prompts) and On Demand Dispatch Taxi Service (9 prompts)' },
+{ src: '/cases/ttt-ai-visibility-pages.png', alt: 'Travel Time Taxi pages cited in AI search answers: taxihalifaxairport.com linked 41 times across 12 pages, led by the airport-to-downtown guide with 11 citations and the Uber vs taxi posts with 10 and 6' },
     ],
   },
   {
